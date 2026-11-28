@@ -1,0 +1,32 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: The validator's own tests
+        run: python3 -m unittest discover tests
+      - name: The documents match the rules
+        run: python3 scripts/render_docs.py --check
+      - name: The data file is valid and the past is untouched
+        run: |
+          base="${{ github.event.pull_request.base.sha || github.event.before }}"
+          if [ -n "$base" ] && git cat-file -e "$base:data.json" 2>/dev/null; then
+            git show "$base:data.json" > /tmp/previous.json
+            python3 scripts/validate.py --previous /tmp/previous.json
+          else
+            python3 scripts/validate.py
+          fi
