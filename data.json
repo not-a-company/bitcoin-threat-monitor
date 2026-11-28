@@ -1,9 +1,435 @@
 {
   "schema_version": 1,
-  "updated_at": null,
-  "readings": {},
-  "finds": {},
-  "history": {},
-  "runs": [],
-  "log": []
+  "updated_at": "2026-11-28T16:14:22Z",
+  "readings": {
+    "keys-cracked": {
+      "figure": 134,
+      "figure_text": "134 bits, the longest key recovered, on Bitcoin's own curve inside a known range",
+      "step": 1,
+      "score": 3,
+      "summary": "The longest key recovered in public is 134 bits long. It was found in July 2026 on Bitcoin's own curve, inside a known range. Bitcoin's keys are 256 bits. The work used known methods and about five months on 200 graphics cards, which is the expected cost. It shows no shortcut.",
+      "read_at": "2026-11-28T16:15:00Z",
+      "source_url": "https://privatekeys.pw/puzzles/bitcoin-puzzle-tx"
+    },
+    "seal-broken": {
+      "figure": 45,
+      "figure_text": "45 of 64 rounds, reached by the best attack on the seal itself",
+      "step": 1,
+      "score": 2,
+      "summary": "The best published attack on the seal itself gets through 45 of its 64 rounds. That result is from 2011 and is barely faster than guessing. Nothing has gone further since. Collisions, a different kind of break, reach 31 rounds.",
+      "read_at": "2026-11-28T16:18:00Z",
+      "source_url": "https://eprint.iacr.org/2011/286"
+    },
+    "early-coins": {
+      "figure": null,
+      "figure_text": "100 bitcoin from 2010 reported as moved in 30 days",
+      "step": 1,
+      "score": 2,
+      "summary": "A tracker reported an address holding 50 bitcoin from 2010 as moved on November 13, and press reports name a second like it. Each is a single mining reward. Old miners move coins like these a few times a year, and nothing suggests a broken key. The owners are unknown.",
+      "read_at": "2026-11-28T16:21:00Z",
+      "source_url": "https://x.com/whale_alert/status/2121094145133465636"
+    },
+    "deadlines": {
+      "figure": null,
+      "figure_text": "2031, the earliest binding date for signatures",
+      "step": 1,
+      "score": 4,
+      "summary": "Yes, one government has. In June 2026 a United States executive order set the end of 2031 for new signatures on the government's most important systems. The earlier guidance pointed to 2035. Other governments still plan for 2035.",
+      "read_at": "2026-11-28T16:24:00Z",
+      "source_url": "https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks"
+    },
+    "software-bugs": {
+      "figure": null,
+      "figure_text": "8 security fixes announced in 12 months, 5 in the 12 months before",
+      "step": 1,
+      "score": 2,
+      "summary": "Eight security fixes were announced in the last 12 months, up from five the year before. None was rated critical. Seven of the eight came in the last five weeks, after the developers began announcing easy-to-find bugs sooner.",
+      "read_at": "2026-11-28T16:27:00Z",
+      "source_url": "https://bitcoincore.org/en/security-advisories/"
+    },
+    "rewritten-records": {
+      "figure": 1,
+      "figure_text": "1 block at a time, four times in 30 days",
+      "step": 0,
+      "score": 0,
+      "summary": "No. In the last 30 days the newest batch of payments was replaced four times, one batch each time, which is ordinary. All 32 computers watched by the tracker agree on the latest batch.",
+      "read_at": "2026-11-28T16:30:00Z",
+      "source_url": "https://fork.observer/"
+    },
+    "old-software": {
+      "figure": 35.9,
+      "figure_text": "35.9% of 21,003 reachable computers",
+      "step": 1,
+      "score": 3,
+      "summary": "About one in three. Of 21,003 reachable computers, 7,535 run software older than the three newest major versions.",
+      "read_at": "2026-11-28T16:33:00Z",
+      "source_url": "https://bitnodes.io/api/v1/snapshots/latest/"
+    },
+    "mining": {
+      "figure": 3,
+      "figure_text": "3 groups needed to pass half: 63.4% of last week's blocks",
+      "step": 1,
+      "score": 4,
+      "summary": "It takes the three largest groups to pass half. Together they found 63.4% of last week's blocks. The two largest found 47.9%, which is under half.",
+      "read_at": "2026-11-28T16:36:00Z",
+      "source_url": "https://mempool.space/api/v1/mining/pools/1w"
+    },
+    "stronger-key": {
+      "figure": null,
+      "figure_text": "Stage 1 of 4: proposed",
+      "step": 3,
+      "score": 5,
+      "summary": "Not yet. Two proposals exist as drafts: one for a new kind of address, and one for moving coins to it. No replacement signature has been chosen, and nothing has a date.",
+      "read_at": "2026-11-28T16:39:00Z",
+      "source_url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki"
+    }
+  },
+  "finds": {
+    "keys-cracked": {
+      "date": "2026-07-28",
+      "text": "A solver known as RetiredCoder recovered the 134-bit key of puzzle 135 on Bitcoin's own curve, after about five months on 200 graphics cards. The method is a known one. Going from 134 to 256 bits takes billions of billions of times more work.",
+      "source_url": "https://privatekeys.pw/puzzles/bitcoin-puzzle-tx",
+      "source_kind": "other"
+    },
+    "seal-broken": {
+      "date": "2024-02-27",
+      "text": "Researchers produced the first practical collision on 31 of SHA-256's 64 rounds. It makes a result from 2013 cheaper and reaches no further. The full 64 rounds are untouched.",
+      "source_url": "https://eprint.iacr.org/2024/349",
+      "source_kind": "peer_reviewed"
+    },
+    "early-coins": {
+      "date": "2026-11-13",
+      "text": "A tracker reported an address holding 50 bitcoin, untouched since 2010, as moved. Press reports name a second address of the same size on the same day. Both are single mining rewards, and the owners are unknown.",
+      "source_url": "https://x.com/whale_alert/status/2121094145133465636",
+      "source_kind": "data"
+    },
+    "deadlines": {
+      "date": "2026-06-22",
+      "text": "A United States executive order set the end of 2031 for moving the government's most important systems to new signatures, and the end of 2030 for key exchange. The earlier guidance pointed to 2035.",
+      "source_url": "https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks",
+      "source_kind": "official"
+    },
+    "software-bugs": {
+      "date": "2026-11-20",
+      "text": "A bug that let one computer stall another's processing of payments was fixed and announced. It is rated medium severity, and fixed versions were released the same day.",
+      "source_url": "https://bitcoincore.org/en/2026/11/20/disclose-orphan-inv-stall/",
+      "source_kind": "official"
+    },
+    "rewritten-records": {
+      "date": "2026-08-08",
+      "text": "Computers running a proposed rule change known as BIP-110 split away onto their own chain. That chain reached 8 blocks by August 28 and stopped. The main record of payments was never rewritten.",
+      "source_url": "https://fork.observer/",
+      "source_kind": "data"
+    },
+    "old-software": {
+      "date": "2026-11-28",
+      "text": "35.9% of reachable computers run software older than the three newest major versions. Version 29 alone accounts for 4,258 of them.",
+      "source_url": "https://bitnodes.io/api/v1/snapshots/latest/",
+      "source_kind": "data"
+    },
+    "mining": {
+      "date": "2026-11-28",
+      "text": "Foundry USA found 24.5% of last week's blocks, AntPool 23.4% and F2Pool 15.5%. In 15 of the last 52 weeks the two largest groups alone passed half, most recently in the spring.",
+      "source_url": "https://mempool.space/api/v1/mining/pools/1w",
+      "source_kind": "data"
+    },
+    "stronger-key": {
+      "date": "2026-02-11",
+      "text": "A second proposal was filed as a draft. It sets out how coins would move to a new kind of key and what would happen to coins that never move.",
+      "source_url": "https://github.com/bitcoin/bips/blob/master/bip-0361.mediawiki",
+      "source_kind": "official"
+    }
+  },
+  "history": {
+    "keys-cracked": [
+      {
+        "date": "2025-12-31",
+        "score": 1,
+        "reconstructed": true
+      },
+      {
+        "date": "2026-07-28",
+        "score": 3,
+        "reconstructed": true
+      },
+      {
+        "date": "2026-11-28",
+        "score": 3,
+        "reconstructed": false
+      }
+    ],
+    "seal-broken": [
+      {
+        "date": "2025-12-31",
+        "score": 2,
+        "reconstructed": true
+      },
+      {
+        "date": "2026-11-28",
+        "score": 2,
+        "reconstructed": false
+      }
+    ],
+    "early-coins": [
+      {
+        "date": "2026-11-28",
+        "score": 2,
+        "reconstructed": false
+      }
+    ],
+    "deadlines": [
+      {
+        "date": "2026-06-22",
+        "score": 4,
+        "reconstructed": true
+      },
+      {
+        "date": "2026-11-28",
+        "score": 4,
+        "reconstructed": false
+      }
+    ],
+    "software-bugs": [
+      {
+        "date": "2025-12-31",
+        "score": 1,
+        "reconstructed": true
+      },
+      {
+        "date": "2026-11-10",
+        "score": 2,
+        "reconstructed": true
+      },
+      {
+        "date": "2026-11-28",
+        "score": 2,
+        "reconstructed": false
+      }
+    ],
+    "rewritten-records": [
+      {
+        "date": "2025-12-31",
+        "score": 0,
+        "reconstructed": true
+      },
+      {
+        "date": "2026-03-23",
+        "score": 4,
+        "reconstructed": true
+      },
+      {
+        "date": "2026-04-22",
+        "score": 0,
+        "reconstructed": true
+      },
+      {
+        "date": "2026-11-28",
+        "score": 0,
+        "reconstructed": false
+      }
+    ],
+    "old-software": [
+      {
+        "date": "2026-11-28",
+        "score": 3,
+        "reconstructed": false
+      }
+    ],
+    "mining": [
+      {
+        "date": "2025-12-01",
+        "score": 4,
+        "reconstructed": true
+      },
+      {
+        "date": "2025-12-29",
+        "score": 7,
+        "reconstructed": true
+      },
+      {
+        "date": "2026-01-05",
+        "score": 4,
+        "reconstructed": true
+      },
+      {
+        "date": "2026-01-12",
+        "score": 7,
+        "reconstructed": true
+      },
+      {
+        "date": "2026-01-19",
+        "score": 4,
+        "reconstructed": true
+      },
+      {
+        "date": "2026-02-09",
+        "score": 7,
+        "reconstructed": true
+      },
+      {
+        "date": "2026-03-02",
+        "score": 4,
+        "reconstructed": true
+      },
+      {
+        "date": "2026-03-16",
+        "score": 7,
+        "reconstructed": true
+      },
+      {
+        "date": "2026-04-13",
+        "score": 4,
+        "reconstructed": true
+      },
+      {
+        "date": "2026-04-20",
+        "score": 7,
+        "reconstructed": true
+      },
+      {
+        "date": "2026-05-18",
+        "score": 4,
+        "reconstructed": true
+      },
+      {
+        "date": "2026-05-25",
+        "score": 7,
+        "reconstructed": true
+      },
+      {
+        "date": "2026-06-08",
+        "score": 4,
+        "reconstructed": true
+      },
+      {
+        "date": "2026-11-28",
+        "score": 4,
+        "reconstructed": false
+      }
+    ],
+    "stronger-key": [
+      {
+        "date": "2025-12-31",
+        "score": 5,
+        "reconstructed": true
+      },
+      {
+        "date": "2026-11-28",
+        "score": 5,
+        "reconstructed": false
+      }
+    ]
+  },
+  "runs": [
+    {
+      "id": "2026-11-28",
+      "started_at": "2026-11-28T16:13:00Z",
+      "finished_at": "2026-11-28T16:14:22Z",
+      "status": "completed",
+      "checks_done": 9,
+      "sources_opened": 21,
+      "note": "The first run. It also rebuilt past scores from dated public records where they could be established. Early coins and out-of-date software have no reliable past record, so their history starts today, and so does the total's."
+    }
+  ],
+  "log": [
+    {
+      "id": "2026-11-28-keys-cracked",
+      "at": "2026-11-28T16:15:00Z",
+      "run": "2026-11-28",
+      "check": "keys-cracked",
+      "did": "Read the standing records for keys of Bitcoin's kind and the tracker of range-limited keys on Bitcoin's own curve.",
+      "found": "The longest generic record is 117 bits, from 2016. On Bitcoin's own curve a 134-bit key inside a known range was recovered on July 28, 2026. By the rule that counts as 134 bits.",
+      "source_url": "https://privatekeys.pw/puzzles/bitcoin-puzzle-tx",
+      "score_before": null,
+      "score_after": 3
+    },
+    {
+      "id": "2026-11-28-seal-broken",
+      "at": "2026-11-28T16:18:00Z",
+      "run": "2026-11-28",
+      "check": "seal-broken",
+      "did": "Read the table of published attacks on SHA-256 and the papers behind its two leading entries.",
+      "found": "The furthest attack on the hash itself is a preimage on 45 rounds, from 2011. A pseudo-preimage reaches 52 rounds, which is an attack on a weakened variant and does not count. No newer result goes further.",
+      "source_url": "https://eprint.iacr.org/2011/286",
+      "score_before": null,
+      "score_after": 2
+    },
+    {
+      "id": "2026-11-28-early-coins",
+      "at": "2026-11-28T16:21:00Z",
+      "run": "2026-11-28",
+      "check": "early-coins",
+      "did": "Searched for reports of coins mined in 2009 or 2010 moving in the last 30 days, and read the tracker's own post.",
+      "found": "Whale Alert reported an address with 50 bitcoin active after 16.2 years on November 13, 2026. Press reports describe a second address of 50 bitcoin the same day. A 75 bitcoin movement the same week was of 2011 coins and falls outside this check.",
+      "source_url": "https://x.com/whale_alert/status/2121094145133465636",
+      "score_before": null,
+      "score_after": 2
+    },
+    {
+      "id": "2026-11-28-deadlines",
+      "at": "2026-11-28T16:24:00Z",
+      "run": "2026-11-28",
+      "check": "deadlines",
+      "did": "Read the United States executive order of June 2026, the final NIST transition report and the published timelines of the European Union and others.",
+      "found": "Executive Order 14412, signed June 22, 2026, requires key exchange to move by the end of 2030 and signatures by the end of 2031 on high-value federal systems. NIST published its final transition report in October 2026.",
+      "source_url": "https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks",
+      "score_before": null,
+      "score_after": 4
+    },
+    {
+      "id": "2026-11-28-software-bugs",
+      "at": "2026-11-28T16:27:00Z",
+      "run": "2026-11-28",
+      "check": "software-bugs",
+      "did": "Counted Bitcoin Core's security advisories by date and read the severity of each from the last 12 months.",
+      "found": "Eight advisories in the last 12 months, five in the 12 before. The newest, from November 20, is rated medium. Two of the eight are rated high and none critical.",
+      "source_url": "https://bitcoincore.org/en/security-advisories/",
+      "score_before": null,
+      "score_after": 2
+    },
+    {
+      "id": "2026-11-28-rewritten-records",
+      "at": "2026-11-28T16:30:00Z",
+      "run": "2026-11-28",
+      "check": "rewritten-records",
+      "did": "Compared the chains seen by 32 computers on fork.observer and measured every replaced block of the last 30 days.",
+      "found": "Four single-block replacements, on November 3, 13, 16 and 27. None deeper. All 32 computers are on the same latest block.",
+      "source_url": "https://fork.observer/",
+      "score_before": null,
+      "score_after": 0
+    },
+    {
+      "id": "2026-11-28-old-software",
+      "at": "2026-11-28T16:33:00Z",
+      "run": "2026-11-28",
+      "check": "old-software",
+      "did": "Counted the software version of every reachable computer on Bitnodes and checked which major versions are the three newest.",
+      "found": "21,003 computers. The three newest major versions are 32, 31 and 30. 7,535 computers, or 35.9%, run something older, most of them version 29.",
+      "source_url": "https://bitnodes.io/api/v1/snapshots/latest/",
+      "score_before": null,
+      "score_after": 3
+    },
+    {
+      "id": "2026-11-28-mining",
+      "at": "2026-11-28T16:36:00Z",
+      "run": "2026-11-28",
+      "check": "mining",
+      "did": "Counted who found each of last week's 1,030 blocks on mempool.space.",
+      "found": "Foundry USA found 24.5%, AntPool 23.4% and F2Pool 15.5%. Two groups reach 47.9% and three reach 63.4%.",
+      "source_url": "https://mempool.space/api/v1/mining/pools/1w",
+      "score_before": null,
+      "score_after": 4
+    },
+    {
+      "id": "2026-11-28-stronger-key",
+      "at": "2026-11-28T16:39:00Z",
+      "run": "2026-11-28",
+      "check": "stronger-key",
+      "did": "Read the status line of each proposal on quantum-resistant signatures in Bitcoin's proposals repository.",
+      "found": "BIP-360 is a draft, assigned in December 2024. BIP-361 is a draft, assigned February 11, 2026. Neither names a chosen signature or a date.",
+      "source_url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+      "score_before": null,
+      "score_after": 5
+    }
+  ]
 }
