@@ -55,7 +55,7 @@
       "figure": {
         "kind": "number",
         "unit": "rounds of 64",
-        "definition": "The most rounds of SHA-256 reached by any published attack that is faster than brute force, whether a collision, a preimage or a weaker variant."
+        "definition": "The most rounds of SHA-256 reached by any published collision or preimage attack on the hash itself that is faster than brute force. Attacks on weakened variants, such as pseudo-preimages and semi-free-start collisions, are noted in the find and do not count."
       },
       "ladder": [
         { "score": 1, "when": "40 rounds or fewer", "range": [0, 40] },

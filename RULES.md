@@ -33,7 +33,7 @@ When any single check scores 8 or more, the total is at least that score.
 
 ### Has anyone broken the seal on Bitcoin's records?
 
-`seal-broken`. The most rounds of SHA-256 reached by any published attack that is faster than brute force, whether a collision, a preimage or a weaker variant.
+`seal-broken`. The most rounds of SHA-256 reached by any published collision or preimage attack on the hash itself that is faster than brute force. Attacks on weakened variants, such as pseudo-preimages and semi-free-start collisions, are noted in the find and do not count.
 
 | Score | When |
 | --- | --- |
