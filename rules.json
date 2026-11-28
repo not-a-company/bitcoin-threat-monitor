@@ -14,25 +14,25 @@
         "from": 0,
         "to": 3,
         "name": "Low",
-        "meaning": "Nothing that protects Bitcoin shows a sign of breaking."
+        "meaning": "No check shows a serious risk to what protects Bitcoin."
       },
       {
         "from": 3,
         "to": 5,
         "name": "Moderate",
-        "meaning": "Several checks have moved, and none shows a break."
+        "meaning": "Several checks have moved, and none shows a serious risk."
       },
       {
         "from": 5,
         "to": 8,
         "name": "High",
-        "meaning": "At least one check shows real progress toward a break."
+        "meaning": "At least one check shows a risk that is rising."
       },
       {
         "from": 8,
         "to": 10,
         "name": "Severe",
-        "meaning": "Something that protects Bitcoin has been broken, or is close."
+        "meaning": "At least one part of what protects Bitcoin is at serious risk."
       }
     ]
   },

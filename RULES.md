@@ -12,10 +12,10 @@ When any single check scores 8 or more, the total is at least that score.
 
 | Total | Band | What it means |
 | --- | --- | --- |
-| 0 to 3 | Low | Nothing that protects Bitcoin shows a sign of breaking. |
-| 3 to 5 | Moderate | Several checks have moved, and none shows a break. |
-| 5 to 8 | High | At least one check shows real progress toward a break. |
-| 8 to 10 | Severe | Something that protects Bitcoin has been broken, or is close. |
+| 0 to 3 | Low | No check shows a serious risk to what protects Bitcoin. |
+| 3 to 5 | Moderate | Several checks have moved, and none shows a serious risk. |
+| 5 to 8 | High | At least one check shows a risk that is rising. |
+| 8 to 10 | Severe | At least one part of what protects Bitcoin is at serious risk. |
 
 ## Can anyone crack the keys that guard coins?
 

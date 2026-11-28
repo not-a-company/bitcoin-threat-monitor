@@ -12,7 +12,7 @@ If you hold bitcoin, you have seen the stories. A new AI model solves a problem 
 
 Some of those stories describe real research. Many describe nothing that changes Bitcoin today. From a headline, the two look the same.
 
-The useful question is a narrow one: has anything happened that would let someone take coins or rewrite Bitcoin's record of payments? A break of that kind would leave traces in public, in a small number of known places. This monitor checks those places every day and writes down what is there.
+The useful question is a narrow one: has anything happened that would let someone take coins or rewrite Bitcoin's record of payments? An event of that kind would leave traces in public, in a small number of known places. This monitor checks those places every day and writes down what is there.
 
 It reports what happened and when, with a link to the source. It scores each check by a rule anyone can read. It makes no forecast and gives no advice.
 
@@ -36,7 +36,7 @@ The list of what to watch was inspired by a report from Social Capital Research,
 
 Every check gets a score from 0 to 10 from its own ladder. 0 means no sign of trouble. 10 means it has happened. The ladders are in [RULES.md](RULES.md).
 
-The total is the average of the nine scores. There is one exception: when any single check scores 8 or more, the total is at least that score. One broken part is enough, so eight quiet checks must never hide it.
+The total is the average of the nine scores. There is one exception: when any single check scores 8 or more, the total is at least that score. One serious risk is enough, so eight quiet checks must never hide it.
 
 The score covers security only. It leaves out price swings, lost passwords, failed exchanges and new laws.
 
