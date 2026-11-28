@@ -41,8 +41,12 @@ def is_date(value):
         return False
 
 
+# An https address with a real host. The website applies the same shape (BitcoinMonitor::Contract).
+HTTPS = re.compile(r"^https://(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z][a-z0-9-]*[a-z0-9](?::\d{1,5})?(?:[/?#][^\s<>\"']*)?$", re.I)
+
+
 def is_url(value):
-    return isinstance(value, str) and value.startswith("https://") and " " not in value and "<" not in value
+    return isinstance(value, str) and len(value) <= 600 and HTTPS.match(value) is not None
 
 
 def is_text(value, limit=TEXT_LIMIT):

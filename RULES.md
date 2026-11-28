@@ -80,14 +80,14 @@ When any single check scores 8 or more, the total is at least that score.
 
 ### Has Bitcoin's record of payments been rewritten?
 
-`rewritten-records`. The deepest replacement of recent blocks seen in the last 30 days.
+`rewritten-records`. The deepest replacement of blocks on the main chain, the one most mining follows, in the last 30 days. A minority chain that splits away and is abandoned is recorded as a find and does not count.
 
 | Score | When |
 | --- | --- |
 | 0 | Single blocks only, or none |
 | 4 | Two blocks replaced at once |
-| 7 | Three or more replaced at once |
-| 10 | The network is split now |
+| 7 | Three to five replaced at once |
+| 10 | Six or more replaced at once |
 
 ### How many computers run out-of-date software?
 

@@ -53,7 +53,7 @@ class RulesTest(unittest.TestCase):
 
     def test_every_number_ladder_covers_its_scale_without_gaps(self):
         probes = {"keys-cracked": [0, 129, 130, 199, 200, 255, 256, 400], "seal-broken": [0, 40, 41, 47, 48, 63, 64],
-                  "rewritten-records": [0, 1, 2, 3, 9], "old-software": [0, 19.99, 20, 39.99, 40, 60, 100], "mining": [1, 2, 3, 4, 12]}
+                  "rewritten-records": [0, 1, 2, 3, 5, 6, 40], "old-software": [0, 19.99, 20, 39.99, 40, 60, 100], "mining": [1, 2, 3, 4, 12]}
         by_id = {c["id"]: c for c in RULES["checks"]}
         for name, figures in probes.items():
             for figure in figures:
@@ -95,6 +95,12 @@ class DataTest(unittest.TestCase):
         data = sample()
         data["finds"]["keys-cracked"]["source_url"] = "http://example.org"
         self.assert_refused(data, "finds/keys-cracked")
+
+    def test_addresses_are_checked_by_their_shape(self):
+        for good in ("https://en.wikipedia.org/wiki/Barreto–Naehrig_curve", "https://example.org/search?q=a|b", "https://sub.example.co.uk:8443/p#x"):
+            self.assertTrue(validate.is_url(good), good)
+        for bad in ("https://[x]", "https://a:b", "https://localhost/x", "http://example.org", "https://exa mple.org", "javascript:alert(1)", None):
+            self.assertFalse(validate.is_url(bad), bad)
 
     def test_markup_in_the_agents_words_is_refused(self):
         data = sample()

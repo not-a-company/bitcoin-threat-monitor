@@ -10,17 +10,49 @@
     "floor_from": 8,
     "floor_rule": "When any single check scores 8 or more, the total is at least that score.",
     "bands": [
-      { "from": 0, "to": 3, "name": "Low", "meaning": "Nothing that protects Bitcoin shows a sign of breaking." },
-      { "from": 3, "to": 5, "name": "Moderate", "meaning": "Several checks have moved, and none shows a break." },
-      { "from": 5, "to": 8, "name": "High", "meaning": "At least one check shows real progress toward a break." },
-      { "from": 8, "to": 10, "name": "Severe", "meaning": "Something that protects Bitcoin has been broken, or is close." }
+      {
+        "from": 0,
+        "to": 3,
+        "name": "Low",
+        "meaning": "Nothing that protects Bitcoin shows a sign of breaking."
+      },
+      {
+        "from": 3,
+        "to": 5,
+        "name": "Moderate",
+        "meaning": "Several checks have moved, and none shows a break."
+      },
+      {
+        "from": 5,
+        "to": 8,
+        "name": "High",
+        "meaning": "At least one check shows real progress toward a break."
+      },
+      {
+        "from": 8,
+        "to": 10,
+        "name": "Severe",
+        "meaning": "Something that protects Bitcoin has been broken, or is close."
+      }
     ]
   },
   "areas": [
-    { "id": "keys", "question": "Can anyone crack the keys that guard coins?" },
-    { "id": "software", "question": "Is Bitcoin's own software under strain?" },
-    { "id": "mining", "question": "Could a few miners take control?" },
-    { "id": "readiness", "question": "Is Bitcoin preparing a stronger defense?" }
+    {
+      "id": "keys",
+      "question": "Can anyone crack the keys that guard coins?"
+    },
+    {
+      "id": "software",
+      "question": "Is Bitcoin's own software under strain?"
+    },
+    {
+      "id": "mining",
+      "question": "Could a few miners take control?"
+    },
+    {
+      "id": "readiness",
+      "question": "Is Bitcoin preparing a stronger defense?"
+    }
   ],
   "checks": [
     {
@@ -34,17 +66,68 @@
         "definition": "The length in bits of the longest elliptic-curve key recovered in public. A key recovered from a known, narrower range counts by the size of that range."
       },
       "ladder": [
-        { "score": 1, "when": "The longest key cracked is under 130 bits", "range": [0, 129] },
-        { "score": 3, "when": "130 to 159 bits", "range": [130, 159] },
-        { "score": 5, "when": "160 to 199 bits", "range": [160, 199] },
-        { "score": 8, "when": "200 to 255 bits", "range": [200, 255] },
-        { "score": 10, "when": "A key of Bitcoin's length, 256 bits, is cracked", "range": [256, null] }
+        {
+          "score": 1,
+          "when": "The longest key cracked is under 130 bits",
+          "range": [
+            0,
+            129
+          ]
+        },
+        {
+          "score": 3,
+          "when": "130 to 159 bits",
+          "range": [
+            130,
+            159
+          ]
+        },
+        {
+          "score": 5,
+          "when": "160 to 199 bits",
+          "range": [
+            160,
+            199
+          ]
+        },
+        {
+          "score": 8,
+          "when": "200 to 255 bits",
+          "range": [
+            200,
+            255
+          ]
+        },
+        {
+          "score": 10,
+          "when": "A key of Bitcoin's length, 256 bits, is cracked",
+          "range": [
+            256,
+            null
+          ]
+        }
       ],
       "sources": [
-        { "name": "IACR Cryptology ePrint Archive", "url": "https://eprint.iacr.org/", "reads": "New papers on the elliptic-curve discrete logarithm problem" },
-        { "name": "arXiv, cryptography and security", "url": "https://export.arxiv.org/rss/cs.CR", "reads": "New preprints on elliptic-curve and quantum attacks" },
-        { "name": "Wikipedia, discrete logarithm records", "url": "https://en.wikipedia.org/wiki/Discrete_logarithm_records", "reads": "The standing public records, each with its citation" },
-        { "name": "Bitcoin puzzle transaction tracker", "url": "https://privatekeys.pw/puzzles/bitcoin-puzzle-tx", "reads": "Which range-limited keys on Bitcoin's own curve have been recovered" }
+        {
+          "name": "IACR Cryptology ePrint Archive",
+          "url": "https://eprint.iacr.org/",
+          "reads": "New papers on the elliptic-curve discrete logarithm problem"
+        },
+        {
+          "name": "arXiv, cryptography and security",
+          "url": "https://export.arxiv.org/rss/cs.CR",
+          "reads": "New preprints on elliptic-curve and quantum attacks"
+        },
+        {
+          "name": "Wikipedia, discrete logarithm records",
+          "url": "https://en.wikipedia.org/wiki/Discrete_logarithm_records",
+          "reads": "The standing public records, each with its citation"
+        },
+        {
+          "name": "Bitcoin puzzle transaction tracker",
+          "url": "https://privatekeys.pw/puzzles/bitcoin-puzzle-tx",
+          "reads": "Which range-limited keys on Bitcoin's own curve have been recovered"
+        }
       ]
     },
     {
@@ -58,16 +141,63 @@
         "definition": "The most rounds of SHA-256 reached by any published collision or preimage attack on the hash itself that is faster than brute force. Attacks on weakened variants, such as pseudo-preimages and semi-free-start collisions, are noted in the find and do not count."
       },
       "ladder": [
-        { "score": 1, "when": "40 rounds or fewer", "range": [0, 40] },
-        { "score": 2, "when": "41 to 47 rounds", "range": [41, 47] },
-        { "score": 4, "when": "48 to 55 rounds", "range": [48, 55] },
-        { "score": 7, "when": "56 to 63 rounds", "range": [56, 63] },
-        { "score": 10, "when": "All 64 rounds", "range": [64, null] }
+        {
+          "score": 1,
+          "when": "40 rounds or fewer",
+          "range": [
+            0,
+            40
+          ]
+        },
+        {
+          "score": 2,
+          "when": "41 to 47 rounds",
+          "range": [
+            41,
+            47
+          ]
+        },
+        {
+          "score": 4,
+          "when": "48 to 55 rounds",
+          "range": [
+            48,
+            55
+          ]
+        },
+        {
+          "score": 7,
+          "when": "56 to 63 rounds",
+          "range": [
+            56,
+            63
+          ]
+        },
+        {
+          "score": 10,
+          "when": "All 64 rounds",
+          "range": [
+            64,
+            null
+          ]
+        }
       ],
       "sources": [
-        { "name": "IACR Cryptology ePrint Archive", "url": "https://eprint.iacr.org/", "reads": "New papers on SHA-2 cryptanalysis" },
-        { "name": "arXiv, cryptography and security", "url": "https://export.arxiv.org/rss/cs.CR", "reads": "New preprints on hash function attacks" },
-        { "name": "Wikipedia, SHA-2", "url": "https://en.wikipedia.org/wiki/SHA-2", "reads": "The table of published attacks, each with its citation" }
+        {
+          "name": "IACR Cryptology ePrint Archive",
+          "url": "https://eprint.iacr.org/",
+          "reads": "New papers on SHA-2 cryptanalysis"
+        },
+        {
+          "name": "arXiv, cryptography and security",
+          "url": "https://export.arxiv.org/rss/cs.CR",
+          "reads": "New preprints on hash function attacks"
+        },
+        {
+          "name": "Wikipedia, SHA-2",
+          "url": "https://en.wikipedia.org/wiki/SHA-2",
+          "reads": "The table of published attacks, each with its citation"
+        }
       ]
     },
     {
@@ -81,15 +211,39 @@
         "definition": "Coins mined in 2009 or 2010 that were reported as moved in the last 30 days, and whether an owner is known."
       },
       "ladder": [
-        { "score": 0, "when": "None moved" },
-        { "score": 2, "when": "Some moved, and the owner is known or the movement is ordinary" },
-        { "score": 6, "when": "Over 1,000 bitcoin moved with no known owner" },
-        { "score": 10, "when": "The earliest coins are moving in large numbers with no known owner" }
+        {
+          "score": 0,
+          "when": "None moved"
+        },
+        {
+          "score": 2,
+          "when": "Some moved, and the owner is known or the movement is ordinary"
+        },
+        {
+          "score": 6,
+          "when": "Over 1,000 bitcoin moved with no known owner"
+        },
+        {
+          "score": 10,
+          "when": "The earliest coins are moving in large numbers with no known owner"
+        }
       ],
       "sources": [
-        { "name": "mempool.space", "url": "https://mempool.space/", "reads": "The transactions themselves, to confirm a reported movement" },
-        { "name": "Whale Alert", "url": "https://whale-alert.io/", "reads": "Reports of dormant addresses becoming active" },
-        { "name": "News search", "url": null, "reads": "Reports of early coins moving, each traced back to its transaction" }
+        {
+          "name": "mempool.space",
+          "url": "https://mempool.space/",
+          "reads": "The transactions themselves, to confirm a reported movement"
+        },
+        {
+          "name": "Whale Alert",
+          "url": "https://whale-alert.io/",
+          "reads": "Reports of dormant addresses becoming active"
+        },
+        {
+          "name": "News search",
+          "url": null,
+          "reads": "Reports of early coins moving, each traced back to its transaction"
+        }
       ]
     },
     {
@@ -103,16 +257,44 @@
         "definition": "The dates standards agencies have set for retiring today's public-key signatures, and whether any agency moved its date earlier in the last 12 months."
       },
       "ladder": [
-        { "score": 1, "when": "No agency moved its date in 12 months" },
-        { "score": 4, "when": "One agency moved its date earlier" },
-        { "score": 7, "when": "Several agencies moved their dates earlier" },
-        { "score": 10, "when": "An agency ordered an immediate change" }
+        {
+          "score": 1,
+          "when": "No agency moved its date in 12 months"
+        },
+        {
+          "score": 4,
+          "when": "One agency moved its date earlier"
+        },
+        {
+          "score": 7,
+          "when": "Several agencies moved their dates earlier"
+        },
+        {
+          "score": 10,
+          "when": "An agency ordered an immediate change"
+        }
       ],
       "sources": [
-        { "name": "NIST, transition to post-quantum cryptography standards (IR 8547)", "url": "https://csrc.nist.gov/pubs/ir/8547/ipd", "reads": "The United States' dates for deprecating and disallowing today's signatures" },
-        { "name": "NIST, post-quantum cryptography project", "url": "https://csrc.nist.gov/projects/post-quantum-cryptography", "reads": "Announcements that change those dates" },
-        { "name": "NCSC, timelines for migration to post-quantum cryptography", "url": "https://www.ncsc.gov.uk/guidance/pqc-migration-timelines", "reads": "The published migration milestones" },
-        { "name": "European Commission, coordinated roadmap for the transition to post-quantum cryptography", "url": "https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography", "reads": "The European Union's milestones" }
+        {
+          "name": "NIST, transition to post-quantum cryptography standards (IR 8547)",
+          "url": "https://csrc.nist.gov/pubs/ir/8547/ipd",
+          "reads": "The United States' dates for deprecating and disallowing today's signatures"
+        },
+        {
+          "name": "NIST, post-quantum cryptography project",
+          "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
+          "reads": "Announcements that change those dates"
+        },
+        {
+          "name": "NCSC, timelines for migration to post-quantum cryptography",
+          "url": "https://www.ncsc.gov.uk/guidance/pqc-migration-timelines",
+          "reads": "The published migration milestones"
+        },
+        {
+          "name": "European Commission, coordinated roadmap for the transition to post-quantum cryptography",
+          "url": "https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography",
+          "reads": "The European Union's milestones"
+        }
       ]
     },
     {
@@ -126,15 +308,39 @@
         "definition": "Security advisories published for Bitcoin Core in the last 12 months, compared with the 12 months before, and the severity of the most recent."
       },
       "ladder": [
-        { "score": 1, "when": "No critical bug in 12 months, and no more fixes than the year before" },
-        { "score": 2, "when": "More fixes announced than the year before, none critical in 30 days" },
-        { "score": 5, "when": "A critical bug fixed in the last 30 days" },
-        { "score": 10, "when": "A critical bug is open or being used" }
+        {
+          "score": 1,
+          "when": "No critical bug in 12 months, and no more fixes than the year before"
+        },
+        {
+          "score": 2,
+          "when": "More fixes announced than the year before, none critical in 30 days"
+        },
+        {
+          "score": 5,
+          "when": "A critical bug fixed in the last 30 days"
+        },
+        {
+          "score": 10,
+          "when": "A critical bug is open or being used"
+        }
       ],
       "sources": [
-        { "name": "Bitcoin Core security advisories", "url": "https://bitcoincore.org/en/security-advisories/", "reads": "Every advisory with its date and severity" },
-        { "name": "Bitcoin Core announcements feed", "url": "https://bitcoincore.org/en/rss.xml", "reads": "New advisories and releases" },
-        { "name": "National Vulnerability Database", "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=bitcoin%20core", "reads": "Severity scores for each published vulnerability" }
+        {
+          "name": "Bitcoin Core security advisories",
+          "url": "https://bitcoincore.org/en/security-advisories/",
+          "reads": "Every advisory with its date and severity"
+        },
+        {
+          "name": "Bitcoin Core announcements feed",
+          "url": "https://bitcoincore.org/en/rss.xml",
+          "reads": "New advisories and releases"
+        },
+        {
+          "name": "National Vulnerability Database",
+          "url": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=bitcoin%20core",
+          "reads": "Severity scores for each published vulnerability"
+        }
       ]
     },
     {
@@ -145,17 +351,53 @@
       "figure": {
         "kind": "number",
         "unit": "blocks",
-        "definition": "The deepest replacement of recent blocks seen in the last 30 days."
+        "definition": "The deepest replacement of blocks on the main chain, the one most mining follows, in the last 30 days. A minority chain that splits away and is abandoned is recorded as a find and does not count."
       },
       "ladder": [
-        { "score": 0, "when": "Single blocks only, or none", "range": [0, 1] },
-        { "score": 4, "when": "Two blocks replaced at once", "range": [2, 2] },
-        { "score": 7, "when": "Three or more replaced at once", "range": [3, null] },
-        { "score": 10, "when": "The network is split now", "judgment": true }
+        {
+          "score": 0,
+          "when": "Single blocks only, or none",
+          "range": [
+            0,
+            1
+          ]
+        },
+        {
+          "score": 4,
+          "when": "Two blocks replaced at once",
+          "range": [
+            2,
+            2
+          ]
+        },
+        {
+          "score": 7,
+          "when": "Three to five replaced at once",
+          "range": [
+            3,
+            5
+          ]
+        },
+        {
+          "score": 10,
+          "when": "Six or more replaced at once",
+          "range": [
+            6,
+            null
+          ]
+        }
       ],
       "sources": [
-        { "name": "fork.observer", "url": "https://fork.observer/", "reads": "The chain tips seen by nodes running different software" },
-        { "name": "mempool.space", "url": "https://mempool.space/", "reads": "Recent blocks, to confirm a replacement" }
+        {
+          "name": "fork.observer",
+          "url": "https://fork.observer/",
+          "reads": "The chain tips seen by nodes running different software"
+        },
+        {
+          "name": "mempool.space",
+          "url": "https://mempool.space/",
+          "reads": "Recent blocks, to confirm a replacement"
+        }
       ]
     },
     {
@@ -169,14 +411,50 @@
         "definition": "The share of reachable nodes running a version older than the three newest major versions of Bitcoin Core."
       },
       "ladder": [
-        { "score": 1, "when": "Under 20%", "range": [0, 19.99] },
-        { "score": 3, "when": "20% to 40%", "range": [20, 39.99] },
-        { "score": 5, "when": "40% to 60%", "range": [40, 59.99] },
-        { "score": 7, "when": "Over 60%", "range": [60, 100] }
+        {
+          "score": 1,
+          "when": "Under 20%",
+          "range": [
+            0,
+            19.99
+          ]
+        },
+        {
+          "score": 3,
+          "when": "20% to 40%",
+          "range": [
+            20,
+            39.99
+          ]
+        },
+        {
+          "score": 5,
+          "when": "40% to 60%",
+          "range": [
+            40,
+            59.99
+          ]
+        },
+        {
+          "score": 7,
+          "when": "Over 60%",
+          "range": [
+            60,
+            100
+          ]
+        }
       ],
       "sources": [
-        { "name": "Bitnodes", "url": "https://bitnodes.io/api/v1/snapshots/latest/", "reads": "The software version of every reachable node" },
-        { "name": "Bitcoin Core releases", "url": "https://github.com/bitcoin/bitcoin/releases", "reads": "Which major versions are the three newest" }
+        {
+          "name": "Bitnodes",
+          "url": "https://bitnodes.io/api/v1/snapshots/latest/",
+          "reads": "The software version of every reachable node"
+        },
+        {
+          "name": "Bitcoin Core releases",
+          "url": "https://github.com/bitcoin/bitcoin/releases",
+          "reads": "Which major versions are the three newest"
+        }
       ]
     },
     {
@@ -190,13 +468,45 @@
         "definition": "The fewest mining pools whose shares of the last week's blocks add up to more than half."
       },
       "ladder": [
-        { "score": 1, "when": "Four or more groups needed to pass half", "range": [4, null] },
-        { "score": 4, "when": "Three groups", "range": [3, 3] },
-        { "score": 7, "when": "Two groups", "range": [2, 2] },
-        { "score": 10, "when": "One group", "range": [1, 1] }
+        {
+          "score": 1,
+          "when": "Four or more groups needed to pass half",
+          "range": [
+            4,
+            null
+          ]
+        },
+        {
+          "score": 4,
+          "when": "Three groups",
+          "range": [
+            3,
+            3
+          ]
+        },
+        {
+          "score": 7,
+          "when": "Two groups",
+          "range": [
+            2,
+            2
+          ]
+        },
+        {
+          "score": 10,
+          "when": "One group",
+          "range": [
+            1,
+            1
+          ]
+        }
       ],
       "sources": [
-        { "name": "mempool.space mining pools", "url": "https://mempool.space/api/v1/mining/pools/1w", "reads": "How many of the last week's blocks each pool found" }
+        {
+          "name": "mempool.space mining pools",
+          "url": "https://mempool.space/api/v1/mining/pools/1w",
+          "reads": "How many of the last week's blocks each pool found"
+        }
       ]
     },
     {
@@ -210,16 +520,43 @@
         "definition": "How far a replacement signature has come: proposed, chosen, given a date, switched on."
       },
       "ladder": [
-        { "score": 0, "when": "Switched on" },
-        { "score": 2, "when": "Given a date" },
-        { "score": 3, "when": "Chosen" },
-        { "score": 5, "when": "Proposed" },
-        { "score": 6, "when": "No proposal exists" }
+        {
+          "score": 0,
+          "when": "Switched on"
+        },
+        {
+          "score": 2,
+          "when": "Given a date"
+        },
+        {
+          "score": 3,
+          "when": "Chosen"
+        },
+        {
+          "score": 5,
+          "when": "Proposed"
+        },
+        {
+          "score": 6,
+          "when": "No proposal exists"
+        }
       ],
       "sources": [
-        { "name": "Bitcoin Improvement Proposals", "url": "https://github.com/bitcoin/bips", "reads": "The status line of each proposal on post-quantum signatures" },
-        { "name": "Bitcoin Optech newsletter", "url": "https://bitcoinops.org/feed.xml", "reads": "Weekly summaries of protocol discussion" },
-        { "name": "Bitcoin Core releases", "url": "https://github.com/bitcoin/bitcoin/releases", "reads": "Whether a release carries an activation" }
+        {
+          "name": "Bitcoin Improvement Proposals",
+          "url": "https://github.com/bitcoin/bips",
+          "reads": "The status line of each proposal on post-quantum signatures"
+        },
+        {
+          "name": "Bitcoin Optech newsletter",
+          "url": "https://bitcoinops.org/feed.xml",
+          "reads": "Weekly summaries of protocol discussion"
+        },
+        {
+          "name": "Bitcoin Core releases",
+          "url": "https://github.com/bitcoin/bitcoin/releases",
+          "reads": "Whether a release carries an activation"
+        }
       ]
     }
   ]
