@@ -12,6 +12,7 @@ Every figure on the page comes from one of these. The agent opens them on each r
 | [arXiv, cryptography and security](https://export.arxiv.org/rss/cs.CR) | New preprints on elliptic-curve and quantum attacks |
 | [Wikipedia, discrete logarithm records](https://en.wikipedia.org/wiki/Discrete_logarithm_records) | The standing public records, each with its citation |
 | [Bitcoin puzzle transaction tracker](https://privatekeys.pw/puzzles/bitcoin-puzzle-tx) | Which range-limited keys on Bitcoin's own curve have been recovered |
+| [Wikipedia, RSA numbers](https://en.wikipedia.org/wiki/RSA_numbers) | Which RSA challenge numbers have been factored in public, each with its citation. RSA-2048 is on the list |
 | News search | Reports and rumors of a break with no paper behind them yet, each logged as an unconfirmed claim |
 
 ## Has anyone broken the seal on Bitcoin's records?

@@ -21,7 +21,7 @@ When any single check scores 8 or more, the total is at least that score.
 
 ### Has anyone cracked a Bitcoin-style key?
 
-`keys-cracked`. The length in bits of the longest elliptic-curve key recovered in public. A key recovered from a known, narrower range counts by the size of that range.
+`keys-cracked`. The length in bits of the longest elliptic-curve key recovered in public. A key recovered from a known, narrower range counts by the size of that range. One event outside this count also sets the score: a confirmed break of RSA-2048. Bitcoin does not use RSA, but a method that breaks it is likely to threaten Bitcoin's kind of key as well. A rumor or a report with no published proof never counts.
 
 | Score | When |
 | --- | --- |
@@ -29,6 +29,7 @@ When any single check scores 8 or more, the total is at least that score.
 | 3 | 130 to 159 bits |
 | 5 | 160 to 199 bits |
 | 8 | 200 to 255 bits |
+| 9 | A break of RSA-2048 is confirmed by published proof: a factored challenge number, a published method, or a recognized cryptography body |
 | 10 | A key of Bitcoin's length, 256 bits, is cracked |
 
 ### Has anyone broken the seal on Bitcoin's records?

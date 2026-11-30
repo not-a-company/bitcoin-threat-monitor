@@ -63,7 +63,7 @@
       "figure": {
         "kind": "number",
         "unit": "bits",
-        "definition": "The length in bits of the longest elliptic-curve key recovered in public. A key recovered from a known, narrower range counts by the size of that range."
+        "definition": "The length in bits of the longest elliptic-curve key recovered in public. A key recovered from a known, narrower range counts by the size of that range. One event outside this count also sets the score: a confirmed break of RSA-2048. Bitcoin does not use RSA, but a method that breaks it is likely to threaten Bitcoin's kind of key as well. A rumor or a report with no published proof never counts."
       },
       "ladder": [
         {
@@ -99,6 +99,11 @@
           ]
         },
         {
+          "score": 9,
+          "when": "A break of RSA-2048 is confirmed by published proof: a factored challenge number, a published method, or a recognized cryptography body",
+          "judgment": true
+        },
+        {
           "score": 10,
           "when": "A key of Bitcoin's length, 256 bits, is cracked",
           "range": [
@@ -127,6 +132,11 @@
           "name": "Bitcoin puzzle transaction tracker",
           "url": "https://privatekeys.pw/puzzles/bitcoin-puzzle-tx",
           "reads": "Which range-limited keys on Bitcoin's own curve have been recovered"
+        },
+        {
+          "name": "Wikipedia, RSA numbers",
+          "url": "https://en.wikipedia.org/wiki/RSA_numbers",
+          "reads": "Which RSA challenge numbers have been factored in public, each with its citation. RSA-2048 is on the list"
         },
         {
           "name": "News search",

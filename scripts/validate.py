@@ -16,6 +16,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE_KINDS = {"data", "peer_reviewed", "preprint", "official", "press", "other"}
+# What a rung outside the count (a confirmed event, such as a break of RSA-2048) may rest on.
+# A press report or a post is a claim, and a claim never moves a score.
+PROOF_KINDS = {"data", "peer_reviewed", "preprint", "official"}
 RUN_STATUSES = {"completed", "incomplete", "failed"}
 DATA_KEYS = {"schema_version", "updated_at", "readings", "finds", "history", "runs", "log"}
 TEXT_LIMIT = 500
@@ -147,6 +150,9 @@ def check_data(data, rules):
                 problems.append(f"readings/{name}: a number check needs its figure")
             elif step_for(check, figure) != step:
                 problems.append(f"readings/{name}: the figure {figure} does not land on the rung it claims")
+        if check["figure"]["kind"] == "number" and ladder[step].get("judgment"):
+            if (data["finds"].get(name) or {}).get("source_kind") not in PROOF_KINDS:
+                problems.append(f"readings/{name}: this rung needs a find that rests on published proof. A press report or a post never moves a score")
         for field in ("figure_text", "summary"):
             if not is_text(reading.get(field, "")):
                 problems.append(f"readings/{name}: {field} must be plain words")

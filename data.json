@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T09:07:40Z",
+  "updated_at": "2026-11-30T16:58:30Z",
   "readings": {
     "keys-cracked": {
       "figure": 134,
@@ -86,10 +86,10 @@
   },
   "finds": {
     "keys-cracked": {
-      "date": "2026-11-25",
-      "text": "A well-known computer scientist wrote that AI labs hold unpublished results that break some cryptography in use. He has seen no details and does not say Bitcoin's keys are affected. No lab has confirmed it and nothing is published, so it is an unconfirmed claim and the score has not moved.",
-      "source_url": "https://scottaaronson.blog/?p=10379",
-      "source_kind": "other"
+      "date": "2026-11-29",
+      "text": "A rumor spread that an AI lab has broken RSA-2048, the encryption much of banking uses, and Elon Musk wrote that he had heard it from a few people. No lab is named, and no factored number, method or paper is published. Bitcoin does not use RSA. It is an unconfirmed claim and the score has not moved.",
+      "source_url": "https://www.ibtimes.co.uk/elon-musk-ai-lab-rsa-2048-encryption-rumours-1835610",
+      "source_kind": "press"
     },
     "seal-broken": {
       "date": "2026-02-22",
@@ -656,6 +656,17 @@
       "did": "Searched the news for reports of a break with no paper behind them, and read the blog post the reports rest on.",
       "found": "On November 25 the computer scientist Scott Aaronson wrote that he is virtually certain AI labs hold unpublished results that break some cryptography in use. He has seen no details and names no system. Press reports repeat rumors about OpenAI and Anthropic. No lab has confirmed it and no method is published. This is an unconfirmed claim. The score stays where it was.",
       "source_url": "https://scottaaronson.blog/?p=10379",
+      "score_before": 3,
+      "score_after": 3
+    },
+    {
+      "id": "2026-11-30-keys-cracked-report-2",
+      "at": "2026-11-30T16:58:30Z",
+      "run": "2026-11-30",
+      "check": "keys-cracked",
+      "did": "Searched the news for the reports that an AI lab has broken RSA-2048, and read the press coverage and the posts it rests on.",
+      "found": "On November 26 the developer Franz Bruckhoff posted that rumors say an AI lab cracked RSA-2048. On November 29 Elon Musk replied that he had heard this from a few people. Neither names a lab or gives evidence. No factored number, method or paper is published, and no lab has confirmed it. Press reports say 21 cryptographers formed a group to review such claims. This is an unconfirmed claim. The score stays where it was.",
+      "source_url": "https://www.ibtimes.co.uk/elon-musk-ai-lab-rsa-2048-encryption-rumours-1835610",
       "score_before": 3,
       "score_after": 3
     }

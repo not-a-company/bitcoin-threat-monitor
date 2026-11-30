@@ -25,7 +25,7 @@ The source of truth for what is measured and how it is scored.
 - `ladder`: rungs in rising order. Each has a `score` and its words in `when`. On a number check a rung also has a `range`, `[low, high]`, both ends included, with `null` for no limit.
 - `total`: how the nine combine, the floor rule and the bands.
 
-A number check is scored mechanically: the figure lands on exactly one rung. A judgment check is scored against the written criteria of its rungs, and the log entry must say what was found.
+A number check is scored mechanically: the figure lands on exactly one rung. One rung is the exception: on `keys-cracked`, the rung marked `judgment` has no range. It is set by an event, a confirmed break of RSA-2048, whatever the figure is. The validator accepts it only when the check's find rests on published proof (`data`, `peer_reviewed`, `preprint` or `official`), so a press report or a post can never put a score there. A judgment check is scored against the written criteria of its rungs, and the log entry must say what was found.
 
 **To change it:** edit `rules.json`, run `python3 scripts/render_docs.py` to rewrite RULES.md and SOURCES.md, and see CONTRIBUTING.md for what a rule change must show.
 

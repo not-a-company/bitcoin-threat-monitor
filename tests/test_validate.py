@@ -86,6 +86,26 @@ class DataTest(unittest.TestCase):
         data["readings"]["mining"]["figure"] = 2  # two pools belongs on the next rung
         self.assert_refused(data, "does not land on the rung")
 
+    def rsa_broken(self, kind):
+        data = sample()
+        data["readings"]["keys-cracked"].update(step=4, score=9)
+        data["history"]["keys-cracked"].append({"date": "2026-11-29", "score": 9, "reconstructed": False})
+        data["finds"]["keys-cracked"]["source_kind"] = kind
+        return data
+
+    def test_a_confirmed_break_of_rsa_2048_scores_nine_whatever_the_key_record_is(self):
+        self.assertEqual(RULES["checks"][0]["ladder"][4]["score"], 9)
+        for kind in ("data", "peer_reviewed", "preprint", "official"):
+            data = self.rsa_broken(kind)
+            self.assertEqual(validate.check_data(data, RULES), [], kind)
+        scores = [r["score"] for r in data["readings"].values()]
+        self.assertEqual(validate.total(scores, RULES), 9.0)
+        self.assertEqual(validate.band(9.0, RULES), "Severe")
+
+    def test_a_rumor_never_moves_the_score(self):
+        for kind in ("press", "other"):
+            self.assertTrue(any("published proof" in p for p in validate.check_data(self.rsa_broken(kind), RULES)), kind)
+
     def test_a_reading_with_no_source_is_refused(self):
         data = sample()
         data["readings"]["keys-cracked"]["source_url"] = None

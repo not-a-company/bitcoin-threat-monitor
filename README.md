@@ -57,6 +57,7 @@ A score is a judgment written down as rules. Another careful person could draw t
 
 - a score that its ladder does not give for its figure
 - a score outside 0 to 10
+- a score raised by a confirmed event, such as a break of RSA-2048, when the find behind it is a press report or a post
 - a reading or a find with no source
 - any change to a past log entry, run or score
 - markup in the agent's words
