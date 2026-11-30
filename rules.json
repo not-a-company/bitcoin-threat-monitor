@@ -127,6 +127,11 @@
           "name": "Bitcoin puzzle transaction tracker",
           "url": "https://privatekeys.pw/puzzles/bitcoin-puzzle-tx",
           "reads": "Which range-limited keys on Bitcoin's own curve have been recovered"
+        },
+        {
+          "name": "News search",
+          "url": null,
+          "reads": "Reports and rumors of a break with no paper behind them yet, each logged as an unconfirmed claim"
         }
       ]
     },
@@ -197,6 +202,11 @@
           "name": "Wikipedia, SHA-2",
           "url": "https://en.wikipedia.org/wiki/SHA-2",
           "reads": "The table of published attacks, each with its citation"
+        },
+        {
+          "name": "News search",
+          "url": null,
+          "reads": "Reports and rumors of an attack on the seal with no paper behind them yet, each logged as an unconfirmed claim"
         }
       ]
     },
