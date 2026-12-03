@@ -52,6 +52,14 @@ Everything short of that is rule 4: a post, a reply, a press report, something a
 
 If a key of Bitcoin's own length is cracked, the rung at 10 applies as before.
 
+## Official advisories
+
+On every run, for `deadlines` and `keys-cracked`, search the news of the last seven days for advisories, statements and orders on post-quantum migration from any national cryptography or security agency (NSA, CISA, NIST, NCSC, BSI, ANSSI, ENISA and their peers). An agency page that is not in `rules.json` still counts: trace the report to the agency's own page and record it there.
+
+- **`deadlines`.** Score it by the ladder's words. An agency that moves a date earlier is a moved date. A call to move faster that sets no new date is an advisory: it becomes the check's find, of the kind `official`, and the score stays where its dates put it. Only an order with immediate effect is the rung at 10. Say in `summary` what the agency asked, of whom, and whether any date moved.
+- **`keys-cracked`.** An agency that says discoveries affect cryptography in use is read for what it names. If it names no algorithm, or names one Bitcoin does not use, it is logged as such and moves no score. An agency that tells systems to replace a kind of key Bitcoin uses (for example every elliptic curve but P-384 and P-521, which takes in Bitcoin's 256-bit curve) is logged in those words, with the agency's own reason. Experts who read such a list as a sign of a break are logged as an unconfirmed claim, named. Neither moves the score until a method is public. It reaches the rung at 9 only by the rules of the section above.
+- **A page that refuses the fetch.** Agency sites often refuse automated readers. Try the agency's own copy of the document (its PDF, its press room). If every copy refuses, read a report that reproduces the text, record that report's address with the kind `press`, and name the agency's document in the text. Log that the agency's page could not be opened.
+
 ## How to write
 
 - `summary` on a reading answers the check's question for today in one or two sentences. Example: "The three largest groups together did 62.9% of last week's mining. The two largest did 47.6%, which is under half."

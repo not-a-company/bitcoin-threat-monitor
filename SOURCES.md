@@ -14,6 +14,8 @@ Every figure on the page comes from one of these. The agent opens them on each r
 | [Bitcoin puzzle transaction tracker](https://privatekeys.pw/puzzles/bitcoin-puzzle-tx) | Which range-limited keys on Bitcoin's own curve have been recovered |
 | [Wikipedia, RSA numbers](https://en.wikipedia.org/wiki/RSA_numbers) | Which RSA challenge numbers have been factored in public, each with its citation. RSA-2048 is on the list |
 | News search | Reports and rumors of a break with no paper behind them yet, each logged as an unconfirmed claim |
+| [Agency statements on cryptographic advances](https://www.nsa.gov/Press-Room/Press-Releases-Statements/) | Statements by NSA, CISA, NIST, NCSC, BSI or ANSSI on discoveries that affect cryptography in use, read for which algorithms they name |
+| [Cryptography Incident Review Group, statements](https://cirg.org/) | Cryptographers' joint assessments of claimed breaks |
 
 ## Has anyone broken the seal on Bitcoin's records?
 
@@ -40,6 +42,11 @@ Every figure on the page comes from one of these. The agent opens them on each r
 | [NIST, post-quantum cryptography project](https://csrc.nist.gov/projects/post-quantum-cryptography) | Announcements that change those dates |
 | [NCSC, timelines for migration to post-quantum cryptography](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines) | The published migration milestones |
 | [European Commission, coordinated roadmap for the transition to post-quantum cryptography](https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography) | The European Union's milestones |
+| [NSA, press releases and the post-quantum cryptography resource hub](https://www.nsa.gov/Cybersecurity/Post-Quantum-Cryptography-Resource-Hub/) | Advisories and dates for national security systems (CNSA 2.0), including calls to move faster |
+| [CISA, post-quantum cryptography initiative](https://www.cisa.gov/quantum) | Joint statements and guidance with NSA and NIST |
+| [BSI, quantum-safe cryptography](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Quantentechnologien-und-Post-Quanten-Kryptografie/quantentechnologien-und-post-quanten-kryptografie_node.html) | Germany's recommendations and dates |
+| [ANSSI, post-quantum cryptography](https://cyber.gouv.fr/en/publications/anssi-views-post-quantum-cryptography-transition) | France's position and its migration phases |
+| Search of official advisories | Every run, a news search for advisories, statements and orders on post-quantum migration from any national cryptography or security agency, each traced to the agency's own page |
 
 ## Are serious bugs being found faster?
 

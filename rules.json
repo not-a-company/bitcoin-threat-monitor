@@ -142,6 +142,16 @@
           "name": "News search",
           "url": null,
           "reads": "Reports and rumors of a break with no paper behind them yet, each logged as an unconfirmed claim"
+        },
+        {
+          "name": "Agency statements on cryptographic advances",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/",
+          "reads": "Statements by NSA, CISA, NIST, NCSC, BSI or ANSSI on discoveries that affect cryptography in use, read for which algorithms they name"
+        },
+        {
+          "name": "Cryptography Incident Review Group, statements",
+          "url": "https://cirg.org/",
+          "reads": "Cryptographers' joint assessments of claimed breaks"
         }
       ]
     },
@@ -314,6 +324,31 @@
           "name": "European Commission, coordinated roadmap for the transition to post-quantum cryptography",
           "url": "https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography",
           "reads": "The European Union's milestones"
+        },
+        {
+          "name": "NSA, press releases and the post-quantum cryptography resource hub",
+          "url": "https://www.nsa.gov/Cybersecurity/Post-Quantum-Cryptography-Resource-Hub/",
+          "reads": "Advisories and dates for national security systems (CNSA 2.0), including calls to move faster"
+        },
+        {
+          "name": "CISA, post-quantum cryptography initiative",
+          "url": "https://www.cisa.gov/quantum",
+          "reads": "Joint statements and guidance with NSA and NIST"
+        },
+        {
+          "name": "BSI, quantum-safe cryptography",
+          "url": "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Quantentechnologien-und-Post-Quanten-Kryptografie/quantentechnologien-und-post-quanten-kryptografie_node.html",
+          "reads": "Germany's recommendations and dates"
+        },
+        {
+          "name": "ANSSI, post-quantum cryptography",
+          "url": "https://cyber.gouv.fr/en/publications/anssi-views-post-quantum-cryptography-transition",
+          "reads": "France's position and its migration phases"
+        },
+        {
+          "name": "Search of official advisories",
+          "url": null,
+          "reads": "Every run, a news search for advisories, statements and orders on post-quantum migration from any national cryptography or security agency, each traced to the agency's own page"
         }
       ]
     },
