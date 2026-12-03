@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T06:44:27Z",
+  "updated_at": "2026-12-03T06:50:27Z",
   "readings": {
     "keys-cracked": {
       "figure": 134,
@@ -31,11 +31,11 @@
     },
     "deadlines": {
       "figure": null,
-      "figure_text": "2031, the earliest binding date for signatures",
-      "step": 1,
-      "score": 4,
-      "summary": "One government has moved a date, and on December 2 its security agency asked for more speed. The National Security Agency advised the owners, operators and vendors of national security systems to speed up the move immediately. It set no new date and it is advice, so no date moved. The June 2026 order's date of 2031 is still the only one moved earlier in 12 months.",
-      "read_at": "2026-12-03T06:43:57Z",
+      "figure_text": "2031, the earliest binding date for signatures; national security systems told to move now",
+      "step": 2,
+      "score": 7,
+      "summary": "Yes, two United States agencies have. In June 2026 an executive order set 2031 for new signatures on the most important systems. On December 2 the National Security Agency advised national security systems to move immediately.",
+      "read_at": "2026-12-03T06:50:27Z",
       "source_url": "https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks"
     },
     "software-bugs": {
@@ -105,7 +105,7 @@
     },
     "deadlines": {
       "date": "2026-12-02",
-      "text": "The United States National Security Agency issued an advisory titled Immediate Actions to Push Toward Post-Quantum. It asks the owners, operators and vendors of national security systems to speed up the move immediately. It sets no new date and is advice, not an order. The United Kingdom's cyber security center answered the same day and kept its own dates of 2028, 2031 and 2035. The agency's own page refused to open, so this rests on a press report of it.",
+      "text": "The United States National Security Agency issued an advisory titled Immediate Actions to Push Toward Post-Quantum. It asks the owners, operators and vendors of national security systems to move immediately. Under the rule adopted on December 3, that counts as a date moved earlier. The agency's own page refused to open, so this rests on a press report of it.",
       "source_url": "https://thequantuminsider.com/2026/12/02/nsa-faster-post-quantum-cryptography-migration/",
       "source_kind": "press"
     },
@@ -206,6 +206,11 @@
       {
         "date": "2026-12-01",
         "score": 4,
+        "reconstructed": false
+      },
+      {
+        "date": "2026-12-03",
+        "score": 7,
         "reconstructed": false
       }
     ],
@@ -1060,6 +1065,18 @@
       "source_url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
       "score_before": 5,
       "score_after": 5
+    },
+    {
+      "id": "2026-12-03-deadlines-correction-1",
+      "at": "2026-12-03T06:50:27Z",
+      "run": "2026-12-03",
+      "check": "deadlines",
+      "did": "Applied the rule merged on December 3: an agency that advises moving immediately has moved its date earlier.",
+      "found": "The National Security Agency's advisory of December 2 counts as a second agency moving its date earlier, after the June 2026 executive order. Two agencies in 12 months is the rung at 7. The earlier entry kept 4 under the rule as it stood.",
+      "source_url": "https://thequantuminsider.com/2026/12/02/nsa-faster-post-quantum-cryptography-migration/",
+      "score_before": 4,
+      "score_after": 7,
+      "corrects": "2026-12-03-deadlines"
     }
   ]
 }
