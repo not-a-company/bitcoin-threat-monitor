@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T06:42:38Z",
+  "updated_at": "2026-12-21T06:45:56Z",
   "readings": {
     "keys-cracked": {
       "figure": 134,
@@ -8,7 +8,7 @@
       "step": 1,
       "score": 3,
       "summary": "The longest key recovered in public is still 134 bits long. Bitcoin's keys are 256 bits. No new paper sets out a way to crack one.",
-      "read_at": "2026-12-20T06:42:38Z",
+      "read_at": "2026-12-21T06:45:56Z",
       "source_url": "https://privatekeys.pw/puzzles/bitcoin-puzzle-tx"
     },
     "seal-broken": {
@@ -17,7 +17,7 @@
       "step": 1,
       "score": 2,
       "summary": "The best published attack on the seal itself gets through 47 of its 64 rounds. It was presented at a peer-reviewed conference in 2026 and is barely faster than guessing. No newer attack on the seal reaches further.",
-      "read_at": "2026-12-20T06:42:38Z",
+      "read_at": "2026-12-21T06:45:56Z",
       "source_url": "https://eprint.iacr.org/2026/353"
     },
     "early-coins": {
@@ -26,7 +26,7 @@
       "step": 2,
       "score": 6,
       "summary": "Yes. Since December 3, 393 mining rewards from 2009 and 2010 have moved for the first time, 19,650 bitcoin in all. None moved since December 16. No owner is named.",
-      "read_at": "2026-12-20T06:42:38Z",
+      "read_at": "2026-12-21T06:45:56Z",
       "source_url": "https://mempool.space/tx/0effe899d78c676c81bb424ea6f72e9a4a5bcb97184b2af239f9ddc152e45148"
     },
     "deadlines": {
@@ -35,7 +35,7 @@
       "step": 2,
       "score": 7,
       "summary": "Yes, two United States agencies have. An executive order of June 2026 set 2031 for new signatures on the most important systems. On December 2 the National Security Agency advised national security systems to move immediately. Agencies in Germany, France and the European Union have since urged speed and kept their dates.",
-      "read_at": "2026-12-20T06:42:38Z",
+      "read_at": "2026-12-21T06:45:56Z",
       "source_url": "https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks"
     },
     "software-bugs": {
@@ -44,7 +44,7 @@
       "step": 1,
       "score": 2,
       "summary": "Eight security fixes were announced in the last 12 months, up from five the year before. None was rated critical. Seven of the eight came since late October, after the developers began announcing easy-to-find bugs sooner.",
-      "read_at": "2026-12-20T06:42:38Z",
+      "read_at": "2026-12-21T06:45:56Z",
       "source_url": "https://bitcoincore.org/en/security-advisories/"
     },
     "rewritten-records": {
@@ -53,25 +53,25 @@
       "step": 0,
       "score": 0,
       "summary": "No. In the last 30 days the newest batch of payments was replaced once, one batch, which is ordinary. The tracker watches 31 computers, and all follow the same chain.",
-      "read_at": "2026-12-20T06:42:38Z",
+      "read_at": "2026-12-21T06:45:56Z",
       "source_url": "https://fork.observer/"
     },
     "old-software": {
-      "figure": 33.7,
-      "figure_text": "33.7% of 23,193 reachable computers",
+      "figure": 33.3,
+      "figure_text": "33.3% of 23,046 reachable computers",
       "step": 1,
       "score": 3,
-      "summary": "About one in three. Of 23,193 reachable computers, 7,809 run software older than the three newest major versions.",
-      "read_at": "2026-12-20T06:42:38Z",
+      "summary": "About one in three. Of 23,046 reachable computers, 7,681 run software older than the three newest major versions.",
+      "read_at": "2026-12-21T06:45:56Z",
       "source_url": "https://bitnodes.io/api/v1/snapshots/latest/"
     },
     "mining": {
       "figure": 3,
-      "figure_text": "3 groups needed to pass half: 59.2% of last week's blocks",
+      "figure_text": "3 groups needed to pass half: 58.3% of last week's blocks",
       "step": 1,
       "score": 4,
-      "summary": "It takes the three largest groups to pass half. Together they found 59.2% of last week's blocks. The two largest found 45.6%, which is under half.",
-      "read_at": "2026-12-20T06:42:38Z",
+      "summary": "It takes the three largest groups to pass half. Together they found 58.3% of last week's blocks. The two largest found 44.4%, which is under half.",
+      "read_at": "2026-12-21T06:45:56Z",
       "source_url": "https://mempool.space/api/v1/mining/pools/1w"
     },
     "stronger-key": {
@@ -80,7 +80,7 @@
       "step": 3,
       "score": 5,
       "summary": "Not yet. Two proposals exist as drafts: one for a new kind of address, and one for moving coins to it. A third, for a new kind of signature, has a number but is not yet accepted. Nothing is chosen, and nothing has a date.",
-      "read_at": "2026-12-20T06:42:38Z",
+      "read_at": "2026-12-21T06:45:56Z",
       "source_url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki"
     }
   },
@@ -122,14 +122,14 @@
       "source_kind": "data"
     },
     "old-software": {
-      "date": "2026-12-20",
-      "text": "33.7% of reachable computers run software older than the three newest major versions. Version 29 alone accounts for 4,202 of them.",
+      "date": "2026-12-21",
+      "text": "33.3% of reachable computers run software older than the three newest major versions. Version 29 alone accounts for 4,164 of them.",
       "source_url": "https://bitnodes.io/api/v1/snapshots/latest/",
       "source_kind": "data"
     },
     "mining": {
-      "date": "2026-12-20",
-      "text": "Foundry USA found 24.5% of last week's blocks, AntPool 21.1% and F2Pool 13.6%. The two largest together found 45.6%, which is 4.4 points short of half.",
+      "date": "2026-12-21",
+      "text": "Foundry USA found 24.9% of last week's blocks, AntPool 19.5% and F2Pool 13.8%. The two largest together found 44.4%, which is 5.6 points short of half.",
       "source_url": "https://mempool.space/api/v1/mining/pools/1w",
       "source_kind": "data"
     },
@@ -582,6 +582,15 @@
       "checks_done": 9,
       "sources_opened": 36,
       "note": "No score changed. The National Security Agency and CISA refused to open, so the news search of official advisories was read instead. Each check's other sources answered."
+    },
+    {
+      "id": "2026-12-21",
+      "started_at": "2026-12-21T06:35:03Z",
+      "finished_at": "2026-12-21T06:45:56Z",
+      "status": "completed",
+      "checks_done": 9,
+      "sources_opened": 38,
+      "note": "No score changed. The National Security Agency, CISA and the puzzle tracker refused to open, and arXiv's feed refused while its search answered. Each check's other sources answered."
     }
   ],
   "log": [
@@ -2916,6 +2925,105 @@
       "did": "Read the status line of each proposal on quantum-resistant signatures and the open requests. Read the newest Optech newsletter, the developers' forum and Bitcoin Core's releases.",
       "found": "BIP-360 and BIP-361 are still drafts, and BIP-363 is still under review. Developers are still debating the Waystone design on the forum. No release carries a switch-on date.",
       "source_url": "https://delvingbitcoin.org/t/waystone-bitcoin-cryptography-upgrade-proposal/3789",
+      "score_before": 5,
+      "score_after": 5
+    },
+    {
+      "id": "2026-12-21-keys-cracked",
+      "at": "2026-12-21T06:45:56Z",
+      "run": "2026-12-21",
+      "check": "keys-cracked",
+      "did": "Read the public records of recovered keys and factored RSA numbers, the ePrint archive, new arXiv papers and the review group's site. Searched the news for reports of a break and for agency statements.",
+      "found": "The record is still 134 bits, and RSA-2048 is not factored. No new paper or report of a break appeared since yesterday. The Tsinghua preprint of December 16 is still unchecked and recovers no key. The puzzle tracker refused to open. The score stays where it was.",
+      "source_url": "https://en.wikipedia.org/wiki/Discrete_logarithm_records",
+      "score_before": 3,
+      "score_after": 3
+    },
+    {
+      "id": "2026-12-21-seal-broken",
+      "at": "2026-12-21T06:45:56Z",
+      "run": "2026-12-21",
+      "check": "seal-broken",
+      "did": "Read the table of published attacks on SHA-256, the ePrint archive and new arXiv papers on hash functions. Searched the news for reports of a break.",
+      "found": "The furthest attack on the seal still reaches 47 of 64 rounds. No new paper on the seal appeared since yesterday, and no new claim of a break was found. The score stays where it was.",
+      "source_url": "https://en.wikipedia.org/wiki/SHA-2",
+      "score_before": 2,
+      "score_after": 2
+    },
+    {
+      "id": "2026-12-21-early-coins",
+      "at": "2026-12-21T06:45:56Z",
+      "run": "2026-12-21",
+      "check": "early-coins",
+      "did": "Read every batch of payments from 980,893 to 981,034 and checked for spends of 2009 or 2010 mining rewards. Searched the news for reports of early coins moving.",
+      "found": "No reward from 2009 or 2010 moved since the last run. The one old-style payment found spent small amounts, not mining rewards. The total since December 3 stays at 19,650 bitcoin. The score stays where it was.",
+      "source_url": "https://mempool.space/",
+      "score_before": 6,
+      "score_after": 6
+    },
+    {
+      "id": "2026-12-21-deadlines",
+      "at": "2026-12-21T06:45:56Z",
+      "run": "2026-12-21",
+      "check": "deadlines",
+      "did": "Read the pages of the United States standards agency and its news list, the United Kingdom's cyber security center, the European Commission and Germany's agency. Searched the news for official advisories of the last seven days.",
+      "found": "No agency moved a date since yesterday, and no new advisory appeared. On December 18 Microsoft moved its own target to the end of 2027, but it is a company, so it does not count. The National Security Agency and CISA pages refused to open.",
+      "source_url": "https://csrc.nist.gov/projects/post-quantum-cryptography/news",
+      "score_before": 7,
+      "score_after": 7
+    },
+    {
+      "id": "2026-12-21-software-bugs",
+      "at": "2026-12-21T06:45:56Z",
+      "run": "2026-12-21",
+      "check": "software-bugs",
+      "did": "Counted Bitcoin Core's security advisories by date and read the project's announcements feed and the vulnerability database.",
+      "found": "Eight advisories in the last 12 months and five in the 12 before, the same as yesterday. The newest is from November 20 and is rated medium. None is rated critical.",
+      "source_url": "https://bitcoincore.org/en/security-advisories/",
+      "score_before": 2,
+      "score_after": 2
+    },
+    {
+      "id": "2026-12-21-rewritten-records",
+      "at": "2026-12-21T06:45:56Z",
+      "run": "2026-12-21",
+      "check": "rewritten-records",
+      "did": "Compared the chains seen by 31 computers on fork.observer and measured every replaced block of the last 30 days.",
+      "found": "One single-block replacement, on November 27. None deeper. All 31 computers follow the same chain, whose newest batch is 981,034.",
+      "source_url": "https://fork.observer/",
+      "score_before": 0,
+      "score_after": 0
+    },
+    {
+      "id": "2026-12-21-old-software",
+      "at": "2026-12-21T06:45:56Z",
+      "run": "2026-12-21",
+      "check": "old-software",
+      "did": "Counted the software version of every reachable computer on Bitnodes and checked which major versions are the three newest.",
+      "found": "23,046 computers. The three newest major versions are still 32, 31 and 30. 7,681 computers, or 33.3%, run an older version, 4,164 of them version 29. Another 83 run other software and are not counted as old.",
+      "source_url": "https://bitnodes.io/api/v1/snapshots/latest/",
+      "score_before": 3,
+      "score_after": 3
+    },
+    {
+      "id": "2026-12-21-mining",
+      "at": "2026-12-21T06:45:56Z",
+      "run": "2026-12-21",
+      "check": "mining",
+      "did": "Counted who found each of last week's 939 blocks on mempool.space.",
+      "found": "Foundry USA found 24.9%, AntPool 19.5% and F2Pool 13.8%. Two groups reach 44.4% and three reach 58.3%.",
+      "source_url": "https://mempool.space/api/v1/mining/pools/1w",
+      "score_before": 4,
+      "score_after": 4
+    },
+    {
+      "id": "2026-12-21-stronger-key",
+      "at": "2026-12-21T06:45:56Z",
+      "run": "2026-12-21",
+      "check": "stronger-key",
+      "did": "Read the status line of each proposal on quantum-resistant signatures and the open requests. Read the newest Optech newsletter, the developers' forum and Bitcoin Core's releases.",
+      "found": "BIP-360 and BIP-361 are still drafts, and BIP-363 is still under review. Optech's year-end review adds nothing new. Developers are still debating the Waystone design. No release carries a switch-on date.",
+      "source_url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
       "score_before": 5,
       "score_after": 5
     }
